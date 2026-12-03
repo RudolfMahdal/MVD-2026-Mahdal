@@ -1,0 +1,70 @@
+Matplotlib is building the font cache; this may take a moment.
+Device: cuda
+Downloading readme:   0%|          | 0.00/7.81k [00:00<?, ?B/s]Downloading readme: 100%|██████████| 7.81k/7.81k [00:00<00:00, 63.0kB/s]Downloading readme: 100%|██████████| 7.81k/7.81k [00:00<00:00, 62.8kB/s]
+Downloading data:   0%|          | 0.00/21.0M [00:00<?, ?B/s]Downloading data:  50%|████▉     | 10.5M/21.0M [00:00<00:00, 28.1MB/s]Downloading data: 100%|██████████| 21.0M/21.0M [00:00<00:00, 49.8MB/s]
+Downloading data:   0%|          | 0.00/20.5M [00:00<?, ?B/s]Downloading data:  51%|█████     | 10.5M/20.5M [00:00<00:00, 53.3MB/s]Downloading data: 100%|██████████| 20.5M/20.5M [00:00<00:00, 83.0MB/s]
+Downloading data:   0%|          | 0.00/42.0M [00:00<?, ?B/s]Downloading data:  25%|██▍       | 10.5M/42.0M [00:00<00:00, 52.6MB/s]Downloading data: 100%|█████████▉| 41.9M/42.0M [00:00<00:00, 138MB/s] Downloading data: 100%|██████████| 42.0M/42.0M [00:00<00:00, 122MB/s]
+Generating train split:   0%|          | 0/25000 [00:00<?, ? examples/s]Generating train split:   4%|▍         | 1000/25000 [00:01<00:44, 539.82 examples/s]Generating train split:  76%|███████▌  | 19000/25000 [00:01<00:00, 13324.29 examples/s]Generating train split: 100%|██████████| 25000/25000 [00:01<00:00, 12644.33 examples/s]
+Generating test split:   0%|          | 0/25000 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 25000/25000 [00:00<00:00, 335954.99 examples/s]
+Generating unsupervised split:   0%|          | 0/50000 [00:00<?, ? examples/s]Generating unsupervised split:  66%|██████▌   | 33000/50000 [00:00<00:00, 327918.33 examples/s]Generating unsupervised split: 100%|██████████| 50000/50000 [00:00<00:00, 334352.95 examples/s]
+Downloading readme:   0%|          | 0.00/1.78k [00:00<?, ?B/s]Downloading readme: 100%|██████████| 1.78k/1.78k [00:00<00:00, 7.01kB/s]Downloading readme: 100%|██████████| 1.78k/1.78k [00:00<00:00, 7.00kB/s]
+Downloading data:   0%|          | 0.00/41.0M [00:00<?, ?B/s]Downloading data:  26%|██▌       | 10.5M/41.0M [00:00<00:01, 18.0MB/s]Downloading data: 100%|██████████| 41.0M/41.0M [00:00<00:00, 69.7MB/s]Downloading data: 100%|██████████| 41.0M/41.0M [00:00<00:00, 57.0MB/s]
+Downloading data:   0%|          | 0.00/3.98M [00:00<?, ?B/s]Downloading data:   8%|▊         | 304k/3.98M [00:00<00:01, 2.29MB/s]Downloading data: 100%|██████████| 3.98M/3.98M [00:00<00:00, 23.0MB/s]
+Downloading data:   0%|          | 0.00/4.24M [00:00<?, ?B/s]Downloading data:   1%|          | 52.1k/4.24M [00:00<00:09, 425kB/s]Downloading data: 100%|██████████| 4.24M/4.24M [00:00<00:00, 25.3MB/s]
+Generating train split:   0%|          | 0/25000 [00:00<?, ? examples/s]Generating train split:  51%|█████     | 12757/25000 [00:00<00:00, 98767.02 examples/s]Generating train split: 100%|██████████| 25000/25000 [00:00<00:00, 104747.54 examples/s]Generating train split: 100%|██████████| 25000/25000 [00:00<00:00, 103519.30 examples/s]
+Generating validation split:   0%|          | 0/2500 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 2500/2500 [00:00<00:00, 109668.77 examples/s]
+Generating test split:   0%|          | 0/2500 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 2500/2500 [00:00<00:00, 106110.77 examples/s]
+Filter:   0%|          | 0/2500 [00:00<?, ? examples/s]Filter: 100%|██████████| 2500/2500 [00:00<00:00, 24914.07 examples/s]Filter: 100%|██████████| 2500/2500 [00:00<00:00, 24740.78 examples/s]
+Filter:   0%|          | 0/2500 [00:00<?, ? examples/s]Filter: 100%|██████████| 2500/2500 [00:00<00:00, 25081.35 examples/s]
+=== ÚLOHA 1: Hledání LR ===
+Some weights of ElectraForSequenceClassification were not initialized from the model checkpoint at AILabTUL/mELECTRA and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+LR=2e-05: konecny loss=0.5548, dev F1=0.6042
+Some weights of ElectraForSequenceClassification were not initialized from the model checkpoint at AILabTUL/mELECTRA and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+LR=0.0001: konecny loss=0.1796, dev F1=0.6238
+Some weights of ElectraForSequenceClassification were not initialized from the model checkpoint at AILabTUL/mELECTRA and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+LR=0.0003: konecny loss=0.0519, dev F1=0.5992
+Some weights of ElectraForSequenceClassification were not initialized from the model checkpoint at AILabTUL/mELECTRA and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+LR=0.0005: konecny loss=0.6931, dev F1=0.3400
+Nejlepsi LR: 0.0001
+Some weights of ElectraForSequenceClassification were not initialized from the model checkpoint at AILabTUL/mELECTRA and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Some weights of ElectraForSequenceClassification were not initialized from the model checkpoint at AILabTUL/mELECTRA and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Some weights of ElectraForSequenceClassification were not initialized from the model checkpoint at AILabTUL/mELECTRA and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+U1 Test F1: 0.6492 [0.6587278023154495, 0.6454448940939381, 0.6433139127639902]
+=== ÚLOHA 2: Učitel e5-small ===
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at intfloat/multilingual-e5-small and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at intfloat/multilingual-e5-small and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at intfloat/multilingual-e5-small and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+U2 Test F1: 0.7634 [0.7631903425910105, 0.7443442506280796, 0.7825249485482186] | Podil pozitivnich: 0.6196
+=== ÚLOHA 3: Student mELECTRA na slabých popiscích ===
+Some weights of ElectraForSequenceClassification were not initialized from the model checkpoint at AILabTUL/mELECTRA and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Some weights of ElectraForSequenceClassification were not initialized from the model checkpoint at AILabTUL/mELECTRA and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Some weights of ElectraForSequenceClassification were not initialized from the model checkpoint at AILabTUL/mELECTRA and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+U3 Test F1: 0.7433 [0.7535246422886027, 0.7495555874817376, 0.726715250270637]
+=== BONUS: Silný učitel + filtrace jistoty ===
+Some weights of XLMRobertaForSequenceClassification were not initialized from the model checkpoint at intfloat/multilingual-e5-large and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Some weights of XLMRobertaForSequenceClassification were not initialized from the model checkpoint at intfloat/multilingual-e5-large and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Some weights of XLMRobertaForSequenceClassification were not initialized from the model checkpoint at intfloat/multilingual-e5-large and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Some weights of ElectraForSequenceClassification were not initialized from the model checkpoint at AILabTUL/mELECTRA and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Some weights of ElectraForSequenceClassification were not initialized from the model checkpoint at AILabTUL/mELECTRA and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Some weights of ElectraForSequenceClassification were not initialized from the model checkpoint at AILabTUL/mELECTRA and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+BONUS Test F1: 0.8460 [0.8432101691728661, 0.8454909075717956, 0.8492128966109437]
+Hotovo! Vysledky ulozeny do vysledky_cv10.json a uloha1_loss.png.
